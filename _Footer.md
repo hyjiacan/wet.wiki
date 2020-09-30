@@ -1,0 +1,1 @@
+[中文](https://gitee.com/hyjiacan/wet/wikis)
